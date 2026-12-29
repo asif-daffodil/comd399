@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1" cellspacing="0" cellpadding="10" align="center">
+        <tr>
+            <th colspan="4">Student List</th>
+        </tr>
+        <tr align="left">
+            <th>SN</th>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>City</th>
+        </tr>
+        <tr>
+            <td>01</td>
+            <td>Md Alhaz</td>
+            <td>Male</td>
+            <td>Natore</td>
+        </tr>
+        <tr>
+            <td>02</td>
+            <td>Sharmin Akter</td>
+            <td rowspan="2">Female</td>
+            <td>Bogura</td>
+        </tr>
+        <tr>
+            <td>03</td>
+            <td>Dilruba Hasan</td>
+            <!-- <td>Female</td> -->
+            <td>Dhaka</td>
+        </tr>
+    </table>
+
+    <form action="">
+        <label for="yname">Your name :</label><br>
+        <input type="text" placeholder="Your name" id="yname">
+        <br><br>
+        <label for="email">Your email :</label><br>
+        <input type="email" placeholder="Your email" id="email">
+        <br><br>
+        <label for="url">Your url :</label><br>
+        <input type="url" placeholder="Your url" id="url">
+        <br><br>
+        <label for="password">Your password :</label><br>
+        <input type="password" placeholder="Your password" id="password">
+        <br><br>
+        <label for="male">
+            <input type="radio" id="male" name="gender">Male
+        </label>
+        <label for="female">
+            <input type="radio" id="female" name="gender">Female
+        </label>
+        <br><br>
+        <label for="HTML">
+            <input type="checkbox" id="HTML" name="skill">HTML
+        </label>
+        <label for="CSS">
+            <input type="checkbox" id="CSS" name="skill">CSS
+        </label>
+        <br><br>
+        <select name="" id="">
+            <option value="">--Select City--</option>
+            <option value="Dhaka">Dhaka</option>
+            <option value="Bogura">Bogura</option>
+            <option value="Natore">Natore</option>
+            <option value="Others">Others</option>
+        </select>
+        <br><br>
+        <textarea name="" id="" placeholder="Your message..."></textarea>
+        <br><br>
+        <label for="upImg">
+            Upload image: <input type="file" id="upImg">
+        </label>
+        <br><br>
+        <button>Submit</button>
+    </form>
+</body>
+</html>

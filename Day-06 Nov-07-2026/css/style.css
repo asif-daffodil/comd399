@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.dhaka {
+    width: 200px;
+    height: 200px;
+    background: url("../images/asif.jpg");
+    background-size: cover;
+    position: relative;
+    top: 20px;
+    left: 20px;
+    transition: 0.5s;
+}
+
+.dhaka:hover {
+    transform: translate(20px, 20px);
+}
+
+.dhanmondi {
+    width: 100px;
+    height: 100px;
+    background: limegreen;
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    transition: 0.5s;
+}
+
+.dhanmondi:hover {
+    transform: scale(1.2);
+}
+
+.khulna {
+    width: 100px;
+    height: 100px;
+    background: hotpink;
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    transition: 0.5s;
+}
+
+.khulna:hover {
+    transform: skew(10deg, 10deg);
+}
+
+.rajshahi {
+    width: 100%;
+    height: 200vh;
+    background: #ccc;
+}
+
+.ctg {
+    width: 40px;
+    height: 400px;
+    background: yellow;
+    position: absolute;
+    top: 20px;
+    right: 60px;
+    padding: 10px;
+}
+
+.bandarban {
+    width: 20px;
+    height: 20px;
+    background: #000;
+    position: sticky;
+    top: 10px;
+    transition: 0.5s;
+}
+
+.bandarban:hover {
+    transform: rotate(360deg);
+}
+
+.main {
+    width: 300px;
+    padding: 20px;
+    /* margin: 20px; */
+    /* margin-top: -200px; */
+    /* margin-left: auto; */
+    /* margin-right: auto; */
+    margin: -200px auto 0px;
+    border: 10px solid #000;
+    background: linear-gradient(to top right, lightblue, lightyellow, lightgreen); 
+    /* background: radial-gradient(lightblue, lightyellow, lightgreen);  */
+    transition: 0.5s;
+}
+
+.main:hover {
+    transform: translate(-20px, -20px) skew(-10deg, -10deg) scale(0.8) rotate(360deg);
+}

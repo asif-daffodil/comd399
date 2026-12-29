@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    background: lightblue;
+}
+
+.container>div {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    animation: dhaka 2s infinite linear;
+}
+
+@keyframes dhaka {
+    0% {
+        background: linear-gradient(to top right, lightyellow, lightpink, lightgray);
+    }
+    50% {
+        background: linear-gradient(to top right, lightskyblue, white, lightcyan);
+    }
+    100% {
+        background: linear-gradient(to top right, lightyellow, lightpink, lightgray);
+    }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+    .container {
+        padding: 32px;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+        background: lightgreen;
+    }
+
+    .container>div {
+        padding: 32px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .container {
+        padding: 40px;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+        background: lightsalmon;
+    }
+
+    .container>div {
+        padding: 40px;
+    }
+}
+
